@@ -1,0 +1,150 @@
+/* Main container with top margin */
+.main
+{
+    margin-top: 100px;
+}
+/* Logo image styling */
+.logo-img
+{
+    display: block;
+    width: 300px;
+    margin-left: auto;/*to center*/
+    margin-right: auto;/*to center*/
+    margin-bottom: 20px;
+}
+.search-input
+{
+    /*4 steps to allign in centre*/
+    display: block;/*to capture the whole horizantal block of space and to stack it up*/
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    /*design the search input box*/
+    line-height: 24px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 24px;
+    border: 1px solid #dfe1e5;
+    
+    
+    
+}
+.btn
+{
+    margin-left: 4px;
+    margin-right: 4px;
+  
+
+    margin-top: 30px;
+
+    background: #dfe1e5;
+    border: none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 4px;
+    font-size: 14px;
+     
+
+}
+.btn-wrapper
+{
+    display: flex;
+    justify-content: center;
+}
+/*
+1.first of all in body add image of google logo  and input field of text
+2.add link to css file <link>
+3.now that you are inside the css file, add the styling to the logo and input
+4. the width of the input field should be greater than the logo (width of input=400,logo 300)
+5.but there is a problem, after extending the browser page, the logo and input field stack up beside each other and not on top of each other,
+to solve this problem we will give display: block; to img and input
+6.now we added some space (margin) above our logo to make it look clean and nice
+7.now instead of givin margin top to the img element, pro developers would wrap the img and input in a div container and then give margin top to that container
+8.now the problem with this is , we will use further the same div container for buttons also(like div inside of a div) so when we do this it will add margin top to that buttons as well which we dont want
+9. so we give class to the div containers. suppose we class="main" to the main outer div and apply margin top to the main div..then it wont be applied to the buttons now
+10. give classes to the logo and input field as well 
+11. apply space between logo and input field using either margin bottom to the logo or margin-top to the input-field
+12. now centering elements: 
+    1. give display: block; to the logo and input field (classes of logo and input field)
+    2. give a specifc width to the logo and input field
+    3.give margin-left: auto(pushes elements to the right);
+    4. give margin-right: auto(pushes elements to the left); 
+    both 3 and 4 together will center the elements
+
+13.padding: applies space in between the content and the border /edges of the continer 
+    if we use only padding : 20px; then it will be applied to all the 4 sides
+    if we use padding: 10px 20px; then it will be applied to top and bottom 10px and left and right 20px
+    if we use padding : 10 20 30 40 then it will be apllied to top 10px, right 20px, bottom 30px and left 40px
+    
+14. border: border is outside of the padding but on the inside of the margin
+    syntax of border: border-width border-style border-color;
+    border-width: 1px;
+    border-style: solid,dotted,dashed;
+    border-color: #dfe1e5;
+
+15. border-radius: 24px; round the corners
+    eg of the button following
+    button
+    {
+        color: #0f1419;
+        border: 1px solid #cfd9de;
+        border-radius: 20px;
+        background: white;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-weight: bold;
+    
+    }   
+16. design the input field now
+    1.height 24px;(use line-height)
+    2. padding above and below: 10px
+    3.padding on both side 30
+    4. thickness of the border 1px
+    color of the border #dfe1e5
+    5. border radius 24px
+
+17. create button google search now and give class
+    1.first of all get the buttons allign in center
+    2. give space between button and input field using margin-top: 30px;
+    3.change background : #dfe1e5;
+    4. remove border
+    5. padding: 8px 16px;
+    6. font-size: 14px;
+    7. border-radius: 4px;
+
+18. now when we create another button of (I'm feeling lucky, you will notice that the buttons stack on top of each other
+    this is because when allign the button in the previous step, we gave display: block; to the buttons
+    so we remove the display block from the buttons  common class btn, now the buttons will be left alliged and not stacked on top of each other
+    there are two ways to allign the buttons on the center now
+    1.use text-allign center
+    2.use flexbox
+
+    if we give text-allign center to the main parent div , it will the center all the elements inside of it 
+
+19. flexbox
+    1.flexbox always contains a PARENT container  and direct children elements
+    2.if we give display: flex to the parent container then all the direct children elements will divided in columns (all elements will be stacked horizantally)
+    3.next we write justify-content: 
+        justify-content: space-between; will give space between the elements
+        justify-content: space-around; will give space around the elements
+        justify-content: center; will center the elements
+        justify-content: start; will push the elements to the left
+        justify-content: end; will push the elements to the right
+    4. to use this flexbox in our buttons, remove display block margin left right auto 
+        add class of btn wrapper to the 2 buttons
+        give display: flex to the wrapper class
+        give justify-content: center; to the wrapper class   
+        now the buttons will be alligned in center now
+    5. add space between the buttons by using margin-left: 5px; margin-right: 5px; to the btn class
+    */
+
+
+
+
+
